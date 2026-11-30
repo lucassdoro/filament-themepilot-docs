@@ -31,6 +31,48 @@ ThemePilot changes how a Filament panel looks without a custom Vite theme. Pick 
 
 The default theme is `ledger`.
 
+Each screenshot shows the light style on the left and the dark style on the right.
+
+**Midnight**
+
+![Midnight theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/midnight.jpg)
+
+**Ledger**
+
+![Ledger theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/ledger.jpg)
+
+**Mono**
+
+![Mono theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/mono.jpg)
+
+**Canvas**
+
+![Canvas theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/canvas.jpg)
+
+**Glass**
+
+![Glass theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/glass.jpg)
+
+**Brutal**
+
+![Brutal theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/brutal.jpg)
+
+**Tonal**
+
+![Tonal theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/tonal.jpg)
+
+**Terminal**
+
+![Terminal theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/terminal.jpg)
+
+**Gazette**
+
+![Gazette theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/gazette.jpg)
+
+**Aurora**
+
+![Aurora theme in light and dark mode](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/aurora.jpg)
+
 ## Requirements
 
 - PHP 8.2 or higher (8.3 for Laravel 13)
@@ -128,6 +170,8 @@ ThemePilotPlugin::make()
 Without `scopedToTenant()`, every tenant shares the settings of the panel. Settings are always stored per panel, so two panels can look different.
 
 ### Settings page
+
+![Appearance settings page](https://raw.githubusercontent.com/lucassdoro/filament-themepilot-docs/main/art/appearance.jpg)
 
 Use `authorize()` to choose who can open the page. The closure is resolved from the container:
 
