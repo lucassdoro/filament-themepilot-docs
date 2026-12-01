@@ -4,6 +4,8 @@ Ten customizable themes for Filament 4 and 5.
 
 ThemePilot changes how a Filament panel looks without a custom Vite theme. Pick one of ten themes, adjust colors, surfaces, fonts, radius, density and layout, and save the result per panel or per tenant. You can also skip the database and fix one theme for the whole app in code.
 
+**[Live preview](https://lucassdoro.github.io/filament-themepilot-docs/)** · **[Buy from €29](https://checkout.anystack.sh/themepilot)**
+
 ## Features
 
 - Ten themes that look different from each other, each with light and dark styles.
