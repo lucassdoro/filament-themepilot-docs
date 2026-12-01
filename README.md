@@ -31,7 +31,7 @@ ThemePilot changes how a Filament panel looks without a custom Vite theme. Pick 
 
 The default theme is `ledger`.
 
-Each screenshot shows the light style on the left and the dark style on the right.
+Try every theme in light and dark mode on the [live preview](https://lucassdoro.github.io/filament-themepilot-docs/). Each screenshot below shows the light style on the left and the dark style on the right.
 
 **Midnight**
 
