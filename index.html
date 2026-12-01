@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThemePilot preview</title>
+<meta name="description" content="Preview the ten ThemePilot themes for Filament 4 and 5 in light and dark mode.">
+<meta property="og:title" content="ThemePilot preview">
+<meta property="og:description" content="Ten customizable themes for Filament 4 and 5.">
+<meta property="og:image" content="https://lucassdoro.github.io/filament-themepilot-docs/preview/ledger-light-dashboard.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f6f7;
+    --surface: #ffffff;
+    --text: #18181b;
+    --muted: #52525b;
+    --border: #e4e4e7;
+    --accent: #4338ca;
+    --frame: #e4e4e7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0b0d;
+      --surface: #151518;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --border: #27272a;
+      --frame: #27272a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0b0d;
+    --surface: #151518;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+    --border: #27272a;
+    --frame: #27272a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 Inter, system-ui, sans-serif;
+  }
+  header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 28px;
+    padding-bottom: 20px;
+  }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -0.01em; }
+  header p { margin: 2px 0 0; color: var(--muted); }
+  .links { display: flex; gap: 8px; flex-shrink: 0; }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    height: 38px;
+    padding: 0 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .themes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .themes button, .segmented button {
+    font: inherit;
+    cursor: pointer;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    height: 36px;
+    padding: 0 14px 0 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .themes button .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--dot); }
+  .themes button[aria-pressed="true"] { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .segmented { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 3px; background: var(--surface); }
+  .segmented button { border: 0; height: 30px; padding: 0 14px; background: transparent; }
+  .segmented button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+  .info { color: var(--muted); margin: 0 0 16px; min-height: 24px; }
+  .info strong { color: var(--text); font-weight: 600; }
+  figure { margin: 0; }
+  .frame {
+    border: 1px solid var(--frame);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--surface);
+    box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.35);
+  }
+  .bar { display: flex; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--frame); }
+  .bar span { width: 10px; height: 10px; border-radius: 50%; background: var(--border); }
+  .frame img { display: block; width: 100%; height: auto; aspect-ratio: 1440 / 900; }
+  footer { color: var(--muted); padding-top: 28px; padding-bottom: 40px; font-size: 14px; }
+  footer a { color: inherit; }
+  @media (max-width: 640px) {
+    header { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>ThemePilot</h1>
+    <p>Ten customizable themes for Filament 4 and 5.</p>
+  </div>
+  <div class="links">
+    <a class="button" href="https://github.com/lucassdoro/filament-themepilot-docs#readme">Docs</a>
+    <a class="button primary" href="https://checkout.anystack.sh/themepilot">Buy from €29</a>
+  </div>
+</header>
+<main>
+  <div class="themes" role="group" aria-label="Theme"></div>
+  <div class="controls">
+    <div class="segmented" role="group" aria-label="Page" data-key="page">
+      <button data-value="dashboard">Dashboard</button>
+      <button data-value="orders">Table</button>
+      <button data-value="appearance">Settings page</button>
+    </div>
+    <div class="segmented" role="group" aria-label="Color mode" data-key="mode">
+      <button data-value="light">Light</button>
+      <button data-value="dark">Dark</button>
+    </div>
+  </div>
+  <p class="info" aria-live="polite"></p>
+  <figure class="frame">
+    <div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
+    <img width="1440" height="900" alt="">
+  </figure>
+</main>
+<footer>
+  Screenshots of a real Filament panel running ThemePilot. Every color, font, radius, density and layout can be changed on the settings page or in code.
+  Use <strong>LAUNCH30</strong> for 30% off until December 31.
+</footer>
+<script>
+  const themes = [
+    ['midnight', 'Midnight', '#6d5df0', 'Dark, dense and calm, with an inset content panel', 'Inter', 'Sidebar'],
+    ['ledger', 'Ledger', '#4338ca', 'Finance dashboard with a colored sidebar and flat cards', 'DM Sans', 'Sidebar'],
+    ['mono', 'Mono', '#0a0a0a', 'Black and white, square corners, monospace labels', 'Geist', 'Top navigation'],
+    ['canvas', 'Canvas', '#1f6fc5', 'Document workspace with a cover band and quiet tables', 'Source Sans 3', 'Sidebar'],
+    ['glass', 'Glass', '#2a63f5', 'Frosted panels on a soft gradient', 'Manrope', 'Floating sidebar'],
+    ['brutal', 'Brutal', '#ff7aa2', 'Thick borders, hard shadows and bright colors', 'Space Grotesk', 'Sidebar'],
+    ['tonal', 'Tonal', '#00696b', 'Tonal surfaces, pill navigation and a filled first stat', 'Roboto', 'Sidebar'],
+    ['terminal', 'Terminal', '#8f5300', 'Amber on black, uppercase, bracketed badges', 'JetBrains Mono', 'Top navigation'],
+    ['gazette', 'Gazette', '#8b1e2d', 'Newspaper rules, serif headings and paper tones', 'Libre Franklin and Fraunces', 'Top navigation'],
+    ['aurora', 'Aurora', '#4d7c0f', 'Icon rail, gradient highlights and rounded shapes', 'Sora', 'Icon rail'],
+  ]
+
+  const state = { theme: 'midnight', mode: 'light', page: 'dashboard' }
+  const params = new URLSearchParams(location.hash.slice(1))
+  for (const key of Object.keys(state)) {
+    if (params.get(key)) state[key] = params.get(key)
+  }
+
+  const themeGroup = document.querySelector('.themes')
+  for (const [key, name, color] of themes) {
+    const button = document.createElement('button')
+    button.dataset.value = key
+    button.style.setProperty('--dot', color)
+    button.innerHTML = `<span class="dot"></span>${name}`
+    button.addEventListener('click', () => set('theme', key))
+    themeGroup.append(button)
+  }
+
+  document.querySelectorAll('.segmented').forEach((group) => {
+    group.querySelectorAll('button').forEach((button) => {
+      button.addEventListener('click', () => set(group.dataset.key, button.dataset.value))
+    })
+  })
+
+  const image = document.querySelector('.frame img')
+  const info = document.querySelector('.info')
+  const src = (theme, mode, page) => `preview/${theme}-${mode}-${page}.jpg`
+
+  function set(key, value) {
+    state[key] = value
+    render()
+  }
+
+  function render() {
+    const theme = themes.find(([key]) => key === state.theme) || themes[0]
+    state.theme = theme[0]
+
+    themeGroup.querySelectorAll('button').forEach((button) => {
+      button.setAttribute('aria-pressed', button.dataset.value === state.theme)
+    })
+    document.querySelectorAll('.segmented').forEach((group) => {
+      group.querySelectorAll('button').forEach((button) => {
+        button.setAttribute('aria-pressed', button.dataset.value === state[group.dataset.key])
+      })
+    })
+
+    image.src = src(state.theme, state.mode, state.page)
+    image.alt = `${theme[1]} theme, ${state.mode} mode, ${state.page} page`
+    info.innerHTML = `<strong>${theme[1]}</strong> · ${theme[3]} · ${theme[4]} · ${theme[5]}`
+    history.replaceState(null, '', '#' + new URLSearchParams(state))
+
+    for (const mode of ['light', 'dark']) {
+      new Image().src = src(state.theme, mode, state.page)
+    }
+  }
+
+  render()
+</script>
+</body>
+</html>
